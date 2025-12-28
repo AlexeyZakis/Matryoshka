@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+  </component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeRunConfigurationManager">
+    <generated>
+      <config projectName="1beacon" targetName="PlatformIO" />
+    </generated>
+  </component>
+  <component name="CMakeSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" ENABLED="true" CONFIG_NAME="Debug" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9aa14141-c06c-468b-b75b-8132558f45eb" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../../../AndroidStudio/ThreeInARow/.idea/AndroidProjectSystem.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../AndroidStudio/ThreeInARow/.idea/caches/deviceStreaming.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../AndroidStudio/ThreeInARow/.idea/deploymentTargetSelector.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../AndroidStudio/ThreeInARow/.idea/runConfigurations.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../AndroidStudio/ThreeInARow/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../AndroidStudio/ThreeInARow/.idea/workspace.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../androidOld/MafiaHelper" beforeDir="false" afterPath="$PROJECT_DIR$/../../../androidOld/MafiaHelper" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../androidStudio/123/ToDoApp" beforeDir="false" afterPath="$PROJECT_DIR$/../../../androidStudio/123/ToDoApp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../androidStudio/AlarmClock" beforeDir="false" afterPath="$PROJECT_DIR$/../../../androidStudio/AlarmClock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../androidStudio/CleanArchitecture" beforeDir="false" afterPath="$PROJECT_DIR$/../../../androidStudio/CleanArchitecture" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../androidStudio/ClickMeIfYouCan" beforeDir="false" afterPath="$PROJECT_DIR$/../../../androidStudio/ClickMeIfYouCan" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../androidStudio/Gradienter" beforeDir="false" afterPath="$PROJECT_DIR$/../../../androidStudio/Gradienter" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../androidStudio/HexAStar" beforeDir="false" afterPath="$PROJECT_DIR$/../../../androidStudio/HexAStar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../androidStudio/InteractiveMap" beforeDir="false" afterPath="$PROJECT_DIR$/../../../androidStudio/InteractiveMap" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../androidStudio/Paint" beforeDir="false" afterPath="$PROJECT_DIR$/../../../androidStudio/Paint" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../androidStudio/PlayerSelector" beforeDir="false" afterPath="$PROJECT_DIR$/../../../androidStudio/PlayerSelector" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../androidStudio/Predicatelogiceditor" beforeDir="false" afterPath="$PROJECT_DIR$/../../../androidStudio/Predicatelogiceditor" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../androidStudio/SportApp/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../androidStudio/SportApp/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../androidStudio/TelegramStatus/team-37/android" beforeDir="false" afterPath="$PROJECT_DIR$/../../../androidStudio/TelegramStatus/team-37/android" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../androidStudio/TemplateApp" beforeDir="false" afterPath="$PROJECT_DIR$/../../../androidStudio/TemplateApp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../androidStudio/ToDoApp" beforeDir="false" afterPath="$PROJECT_DIR$/../../../androidStudio/ToDoApp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../c++/15Puzzle" beforeDir="false" afterPath="$PROJECT_DIR$/../../../c++/15Puzzle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../c++/LeetCodeTemp" beforeDir="false" afterPath="$PROJECT_DIR$/../../../c++/LeetCodeTemp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../c++/Tester" beforeDir="false" afterPath="$PROJECT_DIR$/../../../c++/Tester" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../c++/Tetris" beforeDir="false" afterPath="$PROJECT_DIR$/../../../c++/Tetris" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../c++/arduinoEffects" beforeDir="false" afterPath="$PROJECT_DIR$/../../../c++/arduinoEffects" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../c++/myLibraries" beforeDir="false" afterPath="$PROJECT_DIR$/../../../c++/myLibraries" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../c/Red-Black-Trees" beforeDir="false" afterPath="$PROJECT_DIR$/../../../c/Red-Black-Trees" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../cSharp/5_sem/5semesterCSharpLab" beforeDir="false" afterPath="$PROJECT_DIR$/../../../cSharp/5_sem/5semesterCSharpLab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../cSharp/CodeCloneDetection" beforeDir="false" afterPath="$PROJECT_DIR$/../../../cSharp/CodeCloneDetection" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../cSharp/tournamentScheduleGeneticCMC/441_2_plotnikov" beforeDir="false" afterPath="$PROJECT_DIR$/../../../cSharp/tournamentScheduleGeneticCMC/441_2_plotnikov" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../haskell/vmk/homeworks/2/1_sumWithFold.hs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../haskell/vmk/homeworks/2/2_minimumWithFold.hs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../haskell/vmk/homeworks/2/3_maximumWithFold.hs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../haskell/vmk/homeworks/2/4_mapWithFold.hs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../haskell/vmk/homeworks/2/5_filterWithFold.hs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../haskell/vmk/homeworks/2/6_pow2.hs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../haskell/vmk/homeworks/2/7_сoprimes.hs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../haskell/vmk/homeworks/2/8_polygonalСhainLength.hs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../haskell/vmk/homeworks/2/9_1_exp.hs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../haskell/vmk/homeworks/2/9_2_expC.hs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../haskell/vmk/homeworks/2/9_3_expCGod.hs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../haskell/vmk/homeworks/all.hs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../haskell/vmk/homeworks/uniteFiels.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../../haskell/vmk/homeworks/uniteFiels.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../haskell/vmk/lections/all.hs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../haskell/vmk/lections/uniteFiels.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../../haskell/vmk/lections/uniteFiels.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../kotlin/Bulls-and-Cows" beforeDir="false" afterPath="$PROJECT_DIR$/../../../kotlin/Bulls-and-Cows" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../kotlin/DES" beforeDir="false" afterPath="$PROJECT_DIR$/../../../kotlin/DES" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../kotlin/Dice-probability" beforeDir="false" afterPath="$PROJECT_DIR$/../../../kotlin/Dice-probability" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../kotlin/MafiaHelper" beforeDir="false" afterPath="$PROJECT_DIR$/../../../kotlin/MafiaHelper" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../kotlin/Poker" beforeDir="false" afterPath="$PROJECT_DIR$/../../../kotlin/Poker" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../kotlin/Sudoku-Solver" beforeDir="false" afterPath="$PROJECT_DIR$/../../../kotlin/Sudoku-Solver" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../kotlin/This-is-not-50-50" beforeDir="false" afterPath="$PROJECT_DIR$/../../../kotlin/This-is-not-50-50" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../kotlin/myFunctions" beforeDir="false" afterPath="$PROJECT_DIR$/../../../kotlin/myFunctions" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../kotlin/test/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../../kotlin/test/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../kotlin/test/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../../kotlin/test/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../kotlin/test/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../kotlin/test/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../kotlin/test/.idea/kotlinc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../kotlin/test/.idea/kotlinc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../kotlin/test/.idea/libraries/KotlinJavaRuntimze.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../kotlin/test/.idea/libraries/jetbrains_kotlinx_coroutines_core.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../kotlin/test/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../kotlin/test/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../kotlin/test/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../kotlin/test/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../kotlin/test/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../kotlin/test/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../kotlin/test/src/Main.kt" beforeDir="false" afterPath="$PROJECT_DIR$/../../../kotlin/test/src/Main.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../kotlin/test/test.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../kotlin/test/test.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../python/EGE-analyzer" beforeDir="false" afterPath="$PROJECT_DIR$/../../../python/EGE-analyzer" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../python/Vladimir-Parser" beforeDir="false" afterPath="$PROJECT_DIR$/../../../python/Vladimir-Parser" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../python/main.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../sites/ExpertsCalculator/ExpertsCalculator" beforeDir="false" afterPath="$PROJECT_DIR$/../../../sites/ExpertsCalculator/ExpertsCalculator" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../sp/DontDivideByZero" beforeDir="false" afterPath="$PROJECT_DIR$/../../../sp/DontDivideByZero" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../sp/Roslyn" beforeDir="false" afterPath="$PROJECT_DIR$/../../../sp/Roslyn" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../sportsProgramming" beforeDir="false" afterPath="$PROJECT_DIR$/../../../sportsProgramming" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../temp/CheckMathTest" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="uno" />
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
+  </component>
+  <component name="PlatformioLocalSettings">
+    <option name="availableProjects">
+      <map>
+        <entry>
+          <key>
+            <ExternalProjectPojo>
+              <option name="name" value="1beacon" />
+              <option name="path" value="$PROJECT_DIR$" />
+            </ExternalProjectPojo>
+          </key>
+          <value>
+            <list>
+              <ExternalProjectPojo>
+                <option name="name" value="1beacon" />
+                <option name="path" value="$PROJECT_DIR$" />
+              </ExternalProjectPojo>
+            </list>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="projectSyncType">
+      <map>
+        <entry key="$PROJECT_DIR$" value="RE_IMPORT" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectApplicationVersion">
+    <option name="ide" value="CLion" />
+    <option name="majorVersion" value="2025" />
+    <option name="minorVersion" value="2.4" />
+    <option name="productBranch" value="Classic" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="35qx5RPrjMfMzFjnKbajTMvTtzE" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "PlatformIO.PlatformIO.executor": "Run",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "/home/zakis/Code/arduino/matryoshka",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src" />
+      <recent name="$PROJECT_DIR$/src/projects" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PlatformIO" type="platformio" factoryName="PlatformIO Debug" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="1beacon" TARGET_NAME="PlatformIO" CONFIG_NAME="PlatformIO">
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9aa14141-c06c-468b-b75b-8132558f45eb" name="Changes" comment="" />
+      <created>1763851220680</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1763851220680</updated>
+      <workItem from="1763851221891" duration="1181000" />
+      <workItem from="1763852476809" duration="14564000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
